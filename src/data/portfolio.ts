@@ -207,7 +207,7 @@ export const PROJECTS: Project[] = [
       { label: 'Editor', value: 'Multi-Lang' },
     ],
     images: ['/projects/talent-iq-1.webp'],
-    videoUrl: '/projects/talent-iq-preview.mp4',
+    videoUrl: '/projects/talent-iq-preview.webm',
     liveUrl: 'https://talent-iq-six-livid.vercel.app/',
     githubUrl: 'https://github.com/LasyaRavva/Talent-IQ',
   },

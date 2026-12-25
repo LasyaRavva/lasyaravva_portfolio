@@ -44,13 +44,16 @@ export function ProjectArtwork({
     if (!video) return;
 
     if (shouldPlayVideo) {
+      if (video.readyState === 0) {
+        video.load();
+      }
       video.play().catch(() => {
         // Ignore autoplay rejection if browser restricts playback
       });
     } else {
       video.pause();
     }
-  }, [shouldPlayVideo]);
+  }, [shouldPlayVideo, project.videoUrl]);
 
   const currentImage =
     project.images[activeImageIndex] ?? project.images[0] ?? '';
@@ -85,7 +88,7 @@ export function ProjectArtwork({
         muted
         loop
         playsInline
-        preload="metadata"
+        preload={shouldPlayVideo ? 'auto' : 'metadata'}
         className={`absolute inset-0 h-full w-full object-cover object-top transition-opacity duration-500 ${
           shouldPlayVideo ? 'opacity-100' : 'pointer-events-none opacity-0'
         }`}
