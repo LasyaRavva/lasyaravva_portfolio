@@ -317,7 +317,7 @@ export const EDUCATION: EducationItem[] = [
     period: '2022 – 2026',
     institution: 'N.B.K.R. Institute of Science and Technology',
     credential: "Bachelor's Degree in Computer Science and Engineering (B.Tech)",
-    detail: 'CGPA: 8.4 / 10.0',
+    detail: 'CGPA: 8.5 / 10.0',
     location: 'Vidyanagar',
     accent: 'sage',
   },
