@@ -194,7 +194,7 @@ export const PROJECTS: Project[] = [
       'Multi-language support',
       'Pair-programming experience',
     ],
-    stack: ['React'],
+    stack: ['React', 'Node.js', 'Express', 'MongoDB'],
     palette: {
       primary: '#DFB976',
       secondary: '#7BB09A',
