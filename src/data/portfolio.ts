@@ -131,7 +131,7 @@ export const PROJECTS: Project[] = [
     images: ['/projects/arogya-adarsh-1.webp', '/projects/arogya-adarsh-2.webp'],
     videoUrl: '/projects/arogya-adarsh-preview.webm',
     liveUrl: 'https://arogyaadarshorganic.com/',
-    githubUrl: 'https://github.com/LasyaRavva/Arogya_Adarsh',
+    githubUrl: '',
   },
   {
     id: 'homely-hub',
