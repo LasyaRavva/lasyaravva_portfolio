@@ -409,15 +409,17 @@ export function CaseStudyModal({
                     </div>
 
                     <div className="flex items-center gap-3">
-                      <MagneticButton href={project.githubUrl} cursorText="CODE">
-                        <span
-                          className="inline-flex items-center gap-2 rounded-full border px-5 py-3 font-mono text-xs font-medium tracking-[0.14em] uppercase transition-colors hairline-border hover:border-[var(--accent-secondary)]"
-                          style={{ backgroundColor: 'var(--bg-card)' }}
-                        >
-                          <Github className="h-4 w-4" />
-                          <span>GitHub</span>
-                        </span>
-                      </MagneticButton>
+                      {project.githubUrl && (
+                        <MagneticButton href={project.githubUrl} cursorText="CODE">
+                          <span
+                            className="inline-flex items-center gap-2 rounded-full border px-5 py-3 font-mono text-xs font-medium tracking-[0.14em] uppercase transition-colors hairline-border hover:border-[var(--accent-secondary)]"
+                            style={{ backgroundColor: 'var(--bg-card)' }}
+                          >
+                            <Github className="h-4 w-4" />
+                            <span>GitHub</span>
+                          </span>
+                        </MagneticButton>
+                      )}
 
                       <MagneticButton href={project.liveUrl} cursorText="LIVE">
                         <span
@@ -439,16 +441,18 @@ export function CaseStudyModal({
               className="flex items-center gap-2.5 border-t px-4 py-3 hairline-border md:hidden"
               style={{ backgroundColor: 'var(--bg-card)' }}
             >
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border py-2.5 font-mono text-[11px] font-medium tracking-wider uppercase hairline-border"
-                style={{ backgroundColor: 'var(--bg-elevated)' }}
-              >
-                <Github className="h-3.5 w-3.5" />
-                <span>GitHub</span>
-              </a>
+              {project.githubUrl && (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border py-2.5 font-mono text-[11px] font-medium tracking-wider uppercase hairline-border"
+                  style={{ backgroundColor: 'var(--bg-elevated)' }}
+                >
+                  <Github className="h-3.5 w-3.5" />
+                  <span>GitHub</span>
+                </a>
+              )}
               <a
                 href={project.liveUrl}
                 target="_blank"

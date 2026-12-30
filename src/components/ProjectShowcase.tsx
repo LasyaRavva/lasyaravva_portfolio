@@ -95,15 +95,17 @@ function TiltCard({
           </div>
 
           <div className="flex items-center gap-2" onClick={(e) => e.stopPropagation()}>
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={`${project.title} GitHub`}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border hairline-border text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-secondary)] hover:text-[var(--accent-secondary)]"
-            >
-              <Github className="h-4 w-4" />
-            </a>
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`${project.title} GitHub`}
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border hairline-border text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-secondary)] hover:text-[var(--accent-secondary)]"
+              >
+                <Github className="h-4 w-4" />
+              </a>
+            )}
             <a
               href={project.liveUrl}
               target="_blank"
@@ -286,15 +288,17 @@ export function ProjectShowcase({ onSelectProject }: ProjectShowcaseProps) {
                   className="flex items-center gap-2"
                   onClick={(e) => e.stopPropagation()}
                 >
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label={`${project.title} GitHub repository`}
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-full border hairline-border text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-secondary)] hover:text-[var(--accent-secondary)]"
-                  >
-                    <Github className="h-4 w-4" />
-                  </a>
+                  {project.githubUrl && (
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={`${project.title} GitHub repository`}
+                      className="inline-flex h-10 w-10 items-center justify-center rounded-full border hairline-border text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-secondary)] hover:text-[var(--accent-secondary)]"
+                    >
+                      <Github className="h-4 w-4" />
+                    </a>
+                  )}
                   <a
                     href={project.liveUrl}
                     target="_blank"
